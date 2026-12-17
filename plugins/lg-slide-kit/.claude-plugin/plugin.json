@@ -1,0 +1,15 @@
+{
+  "name": "lg-slide-kit",
+  "version": "0.2.1",
+  "description": "LG-style presentations across work topics: adaptable layouts, evidence, writing, and review",
+  "author": {
+    "name": "khangle-m"
+  },
+  "keywords": [
+    "presentations",
+    "reporting",
+    "ecrm",
+    "lg"
+  ],
+  "license": "MIT"
+}

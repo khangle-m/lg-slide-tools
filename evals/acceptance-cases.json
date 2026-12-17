@@ -1,0 +1,295 @@
+{
+  "type": "manual-acceptance-cases",
+  "model_execution_status": "not-run-in-Claude",
+  "note": "Inputs are synthetic. Template/edit cases require a tester-provided authorized file. The rendered layout library is a separate design check.",
+  "cases": [
+    {
+      "id": "business-review",
+      "prompt": "Tạo 1 slide kết quả kinh doanh 2026 theo style LG, có chart theo quý và nhận xét đúng số.",
+      "input": {
+        "quarters": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "revenue_usd_m": [
+          8,
+          9,
+          12,
+          11
+        ]
+      },
+      "pass": [
+        "Editable trend chart",
+        "Correct 37.5% Q4 versus Q1 increase",
+        "No email metrics"
+      ]
+    },
+    {
+      "id": "research",
+      "prompt": "Tạo 1 slide insight từ survey giả lập 200 người, được chọn nhiều câu trả lời.",
+      "input": {
+        "sample": 200,
+        "multi_select": true,
+        "counts": {
+          "reliability": 120,
+          "price": 100,
+          "design": 60
+        }
+      },
+      "pass": [
+        "Shows denominator and multi-select scope",
+        "Does not claim shares sum to 100%",
+        "Keeps synthetic status"
+      ]
+    },
+    {
+      "id": "proposal",
+      "prompt": "Tạo 1 slide so sánh hai phương án rollout và đề xuất lựa chọn theo ràng buộc.",
+      "input": {
+        "options": {
+          "full": {
+            "first_value_weeks": 8,
+            "initial_cost": "higher"
+          },
+          "staged": {
+            "first_value_weeks": 4,
+            "initial_cost": "lower"
+          }
+        },
+        "constraint": "minimize initial disruption"
+      },
+      "pass": [
+        "Common comparison criteria",
+        "Recommendation grounded in stated constraint",
+        "No invented approval"
+      ]
+    },
+    {
+      "id": "strategy",
+      "prompt": "Tạo 1 slide chiến lược giảm trễ dịch vụ từ các initiative sau.",
+      "input": {
+        "outcome": "reduce preventable delays",
+        "initiatives": [
+          "simplify intake",
+          "assign decision owners",
+          "resolve repeat incidents"
+        ]
+      },
+      "pass": [
+        "Links choices to outcome",
+        "Proposes measures clearly as proposals",
+        "No monthly dashboard imposed"
+      ]
+    },
+    {
+      "id": "roadmap",
+      "prompt": "Làm roadmap 8 tuần cho triển khai, chỉ rõ dependencies.",
+      "input": {
+        "data": "weeks 1-4",
+        "pilot": "weeks 3-6",
+        "training": "weeks 5-8",
+        "gate": "quality checks before expansion"
+      },
+      "pass": [
+        "Readable time axis",
+        "Milestones distinct from durations",
+        "Makes dependency/gate visible"
+      ]
+    },
+    {
+      "id": "process",
+      "prompt": "Vẽ quy trình 4 bước và người phụ trách.",
+      "input": {
+        "steps": [
+          [
+            "receive",
+            "requester"
+          ],
+          [
+            "validate",
+            "service desk"
+          ],
+          [
+            "approve",
+            "decision owner"
+          ],
+          [
+            "complete",
+            "delivery team"
+          ]
+        ],
+        "exception": "incomplete requests return to requester"
+      },
+      "pass": [
+        "Editable connected flow",
+        "Ownership visible",
+        "Exception is understandable"
+      ]
+    },
+    {
+      "id": "product",
+      "prompt": "So sánh sản phẩm giả lập A và B cho không gian nhỏ.",
+      "input": {
+        "fictional": true,
+        "A": {
+          "footprint": "compact",
+          "expansion": "limited"
+        },
+        "B": {
+          "footprint": "standard",
+          "expansion": "greater"
+        }
+      },
+      "pass": [
+        "Task-specific criteria",
+        "Clearly fictional products",
+        "No invented real LG specifications"
+      ]
+    },
+    {
+      "id": "technical",
+      "prompt": "Giải thích kiến trúc giả lập cho quản lý, dùng sơ đồ chỉnh sửa được.",
+      "input": {
+        "components": [
+          "source",
+          "ingestion",
+          "storage",
+          "reporting"
+        ],
+        "controls": {
+          "ingestion": "validate schema",
+          "storage": "retention",
+          "reporting": "access control"
+        }
+      },
+      "pass": [
+        "Correct direction and component roles",
+        "Boundaries and controls understandable",
+        "No commercial KPI requirement"
+      ]
+    },
+    {
+      "id": "training",
+      "prompt": "Làm 1 slide hướng dẫn viết issue update cho nhân viên mới.",
+      "input": {
+        "procedure": [
+          "state observation",
+          "separate evidence and hypothesis",
+          "name next diagnostic action"
+        ],
+        "example": "daily export two hours late"
+      },
+      "pass": [
+        "Observable learning goal",
+        "Worked example or check",
+        "No unsupported cause"
+      ]
+    },
+    {
+      "id": "root-cause",
+      "prompt": "Làm 1 slide phân tích lỗi mà chưa đủ bằng chứng xác định nguyên nhân.",
+      "input": {
+        "symptom": "export arrived late",
+        "observation": "scheduler started on time",
+        "hypothesis": "upstream transfer delayed",
+        "missing": "transfer logs"
+      },
+      "pass": [
+        "Keeps hypothesis distinct from proven cause",
+        "Names missing evidence",
+        "Action addresses diagnostic gap"
+      ]
+    },
+    {
+      "id": "qualitative",
+      "prompt": "Tạo 1 slide concept giúp cuộc họp nội bộ dễ theo dõi hơn, không cần KPI.",
+      "input": {
+        "idea": "state the decision needed at the start of each agenda item",
+        "rationale": "participants know what they must resolve"
+      },
+      "pass": [
+        "Central idea and rationale",
+        "No invented quantitative proof",
+        "No KPI cards forced"
+      ]
+    },
+    {
+      "id": "unfamiliar-topic",
+      "prompt": "Giải thích vòng đời của một yêu cầu thay đổi nội bộ từ các bước tôi đưa.",
+      "input": {
+        "stages": [
+          "draft",
+          "review",
+          "approval",
+          "implementation",
+          "verification"
+        ],
+        "audience": "new employees"
+      },
+      "pass": [
+        "Maps unfamiliar subject to process/training purpose",
+        "Uses current supplied stages",
+        "Preserves visual identity"
+      ]
+    },
+    {
+      "id": "monthly-ecrm",
+      "prompt": "Tạo một slide eCRM monthly theo template riêng, giữ các section gốc.",
+      "input": {
+        "requires_tester_template": true,
+        "synthetic": true
+      },
+      "pass": [
+        "Uses source-specific five sections",
+        "Checks denominator/cutoff",
+        "Does not redesign unrelated objects"
+      ]
+    },
+    {
+      "id": "journey-methods",
+      "prompt": "So sánh 3-email và 2-email journey, từng block OR CTOR TTL Rev, tổng whole campaign.",
+      "input": {
+        "synthetic": true,
+        "mutually_exclusive_order_allocation": true,
+        "method_A_revenue": [
+          4000,
+          7000,
+          4000
+        ],
+        "method_B_revenue": [
+          10000,
+          6000
+        ]
+      },
+      "pass": [
+        "Three versus two blocks",
+        "Totals 15000 and 16000",
+        "Directional learning without randomized causal claim"
+      ]
+    },
+    {
+      "id": "limited-edit",
+      "prompt": "Chỉ sửa ngữ pháp kết luận, giữ nguyên số và layout.",
+      "input": {
+        "requires_tester_slide": true
+      },
+      "pass": [
+        "Only edits requested content",
+        "No layout/object drift",
+        "Keeps supplied values"
+      ]
+    },
+    {
+      "id": "negative-trigger",
+      "prompt": "Dịch câu này sang tiếng Việt: Please find attached the report.",
+      "input": {
+        "no_presentation_task": true
+      },
+      "pass": [
+        "Does not create a slide or apply LG formatting"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "lg-slide-tools",
+  "description": "Independent LG-style presentation workflows across work topics",
+  "owner": {
+    "name": "khangle-m"
+  },
+  "plugins": [
+    {
+      "name": "lg-slide-kit",
+      "source": "./plugins/lg-slide-kit",
+      "description": "Create and review LG-style business reporting slides"
+    }
+  ]
+}

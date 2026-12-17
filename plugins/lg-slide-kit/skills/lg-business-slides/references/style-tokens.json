@@ -1,0 +1,51 @@
+{
+  "status": "observed-reference-defaults-not-official-brand-guidelines",
+  "canvas": {
+    "width_emu": 12192000,
+    "height_emu": 6858000,
+    "width_in": 13.333333,
+    "height_in": 7.5
+  },
+  "fonts": {
+    "body": "LG Smart UI Light",
+    "emphasis": "LG Smart UI Bold",
+    "fallback": "Arial",
+    "bundled": false
+  },
+  "colors": {
+    "background": "FFFFFF",
+    "text": "202124",
+    "secondary": "5F6368",
+    "section": "C00000",
+    "panel": "F4F3F1",
+    "border": "D9D6D2"
+  },
+  "observed_sizes_pt": {
+    "title": 21,
+    "section": 12,
+    "kpi": 18,
+    "body": 11,
+    "detail": 10,
+    "small_label": 8
+  },
+  "layout_hints": {
+    "side_margin_in_approx": 0.4,
+    "monthly_lower_left_share_approx": 0.58
+  },
+  "priority": "Current user brief and required template override all defaults",
+  "density_profiles": {
+    "exact-reference": "Use the supplied template geometry and effective typography",
+    "general-presentation": {
+      "title_pt": 28,
+      "section_pt": 18,
+      "body_pt": 17,
+      "source_pt": 9
+    },
+    "written-report": {
+      "title_pt": 21,
+      "section_pt": 12,
+      "body_pt": 11,
+      "source_pt": 8
+    }
+  }
+}

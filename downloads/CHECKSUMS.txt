@@ -1,0 +1,3 @@
+d05a72a247ef9f77d826cfc9fe2a033c3a6aab2a0d0991745834e98cb71b1ee2  lg-business-slides-v0.2.1.zip
+315f6df4eb4a04d6d6b1adc007fe4fe94081ac0bde4949cff9f1c62b31eeb437  lg-slide-kit-v0.2.1.zip
+025476efca8497a22a0696dd803d9a9db44df83c690e397dfec84c8d26bdfaa4  lg-slide-tools-v0.2.1-source.zip
